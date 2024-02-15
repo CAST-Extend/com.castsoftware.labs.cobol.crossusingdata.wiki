@@ -85,7 +85,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER link between same name Cobol Data defined in the Linkage Section of the sub-programs |
+| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER links between same-name Cobol Data defined in the Linkage Section of the sub-programs |
 
 <a name="graphical"></a>
 ## Sample graphical view in Imaging Viewer
