@@ -23,7 +23,7 @@ It will create recursive REFER links between the matching Cobol Data items in th
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your application contains COBOL programs executing CALL USING statements and in situations where you need to understand the data being shared in su-programs.
+When your application contains COBOL programs executing CALL USING statements and in situations where you need to understand the data being shared in sub-programs.
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
@@ -75,7 +75,22 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described below:   
 Application Extension log : check for any syntax error (Python Traceback) and report on number of links created.
 
-![Sample log with correct execution and links found](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LogFileSample.png)
+![Sample log with correct execution and links found]
+Running plugin com.castsoftware.labs.cobol.crossusingdata...
+##################################################################
+Populating work tables...
+(1/5)
+(2/5)
+(3/5)
+(4/5)
+(5/5)
+*******************************
+About to create 26874 link(s)
+*******************************
+Creating links...
+Done.
+##################################################################
+Done running plugin com.castsoftware.labs.cobol.crossusingdata.
 
 <a name="expect"></a>
 # What results can you expect?
@@ -85,7 +100,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| REFER           | COBOL Data      | COBOL Data      |  REFER link between the Cobol Data defined in the Linkage Section of the callee and the referenced one defined in the caller |
+| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER link between the matching Cobol Data defined in the Linkage Section of the sub-programs |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
