@@ -73,24 +73,10 @@ At End of the analysis, the Extension Point "End Application" is launched.
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:   
-Application Extension log : check for any syntax error (Python Traceback) and report on number of links created.
+"Run extensions after analysis" log : check for any syntax error (Python Traceback) and report on number of links created.
 
 ![Sample log with correct execution and links found]
-Running plugin com.castsoftware.labs.cobol.crossusingdata...
-##################################################################
-Populating work tables...
-(1/5)
-(2/5)
-(3/5)
-(4/5)
-(5/5)
-*******************************
-About to create 26874 link(s)
-*******************************
-Creating links...
-Done.
-##################################################################
-Done running plugin com.castsoftware.labs.cobol.crossusingdata.
+
 
 <a name="expect"></a>
 # What results can you expect?
