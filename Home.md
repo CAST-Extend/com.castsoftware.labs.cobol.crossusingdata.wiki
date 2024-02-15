@@ -76,7 +76,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 "Run extensions after analysis" log : check for any syntax error (Python Traceback) and report on number of links created.
 
 ![Sample log with correct execution and links found]
-
+(https://github.com/CAST-Extend/com.castsoftware.labs.cobol.crossusingdata/blob/c6d83f14f0f52aad165c875185adc019af0b54dc/LogOutput.png)
 
 <a name="expect"></a>
 # What results can you expect?
