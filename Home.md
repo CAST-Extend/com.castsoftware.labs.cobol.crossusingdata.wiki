@@ -18,8 +18,8 @@ The extension is published under GNU Lesser General Public License v2.1.
 
 <a name="introduction"></a>
 # Introduction 
-This extension helps track data sharing by creating links between Cobol Data items used in multiple sub-programs called by the same main program.
-It will create recursive REFER links between the matching Cobol Data items in the sub-programs.   
+This extension helps track data sharing by creating links between shared Cobol Data items used in sub-programs called by the same main program.
+It will create recursive REFER links between the matching sub-program Cobol Data items.   
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -85,7 +85,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER links between same-name Cobol Data defined in the Linkage Section of the sub-programs |
+| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER links between same-name Cobol Data defined in the Linkage Section of the 2 sub-programs |
 
 <a name="graphical"></a>
 ## Sample graphical view in Imaging Viewer
