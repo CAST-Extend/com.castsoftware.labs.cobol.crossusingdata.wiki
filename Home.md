@@ -82,7 +82,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 New links will be created.
 
 <a name="links"></a>
-## List of links between custom objects
+## List of links
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | REFER           | COBOL Data      | COBOL Data      |  Recursive REFER links between same-name Cobol Data defined in the Linkage Section of the 2 sub-programs |
