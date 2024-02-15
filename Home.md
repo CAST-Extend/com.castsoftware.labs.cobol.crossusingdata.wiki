@@ -12,8 +12,8 @@ The extension is published under GNU Lesser General Public License v2.1.
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-   - [List of links between custom objects](#links)
-   - [Sample graphical view in Enlighten](#graphical)
+   - [List of links](#links)
+   - [Sample graphical view in Imaging Viewer](#graphical)
 - [Release Notes](#RN)
 
 <a name="introduction"></a>
