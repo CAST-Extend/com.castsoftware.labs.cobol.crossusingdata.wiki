@@ -85,12 +85,12 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER link between the matching Cobol Data defined in the Linkage Section of the sub-programs |
+| REFER           | COBOL Data      | COBOL Data      |  Recursive REFER link between same name Cobol Data defined in the Linkage Section of the sub-programs |
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
+## Sample graphical view in Imaging Viewer
 
-![Sample graphical view showing the referencing and referenced data](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.callusingdata/blob/c2426cd191d903e40c3cadf647b4f84a5c13c3ed/LinksCreatedView.png)  
+![Sample graphical view showing the links created by the extension](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.crossusingdata/blob/7ce30d4f013f3fe61dd0ab8f7be0c1f7b000bb75/ImagingView.png)  
 
 <a name="RN"></a>
 # Release Notes
