@@ -90,6 +90,12 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Imaging Viewer
 
+The extension will create the recursive Refer links only if the Cobol Data is declared in the linkage section.
+Also, it will not create the recursive Refer links if the Cobol Data is not used/referenced in its program (no ACCESS link): this behavior avoids creating useless Refer links.
+The example below illustrates the results: 
+- the DD data items are linked by the extension because they are part of the linkage section and are used/referenced in their respective programs (ACCESS link)
+- the D data items are not linked by the extension because they are not used/referenced (no ACCESS link)
+
 ![Sample graphical view showing the links created by the extension](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.crossusingdata/blob/7019bff540f8c523fb0ffb9789f6725c5fff9c68/ImagingView.png)  
 
 <a name="RN"></a>
