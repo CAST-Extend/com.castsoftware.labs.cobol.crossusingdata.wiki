@@ -90,7 +90,7 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Imaging Viewer
 
-![Sample graphical view showing the links created by the extension](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.crossusingdata/blob/7ce30d4f013f3fe61dd0ab8f7be0c1f7b000bb75/ImagingView.png)  
+![Sample graphical view showing the links created by the extension](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.crossusingdata/blob/7019bff540f8c523fb0ffb9789f6725c5fff9c68/ImagingView.png)  
 
 <a name="RN"></a>
 # Release Notes
