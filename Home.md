@@ -23,7 +23,7 @@ It will create recursive REFER links between the matching sub-program Cobol Data
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your application contains COBOL programs executing CALL USING statements and in situations where you need to understand the data being shared in sub-programs.
+When your application contains COBOL programs executing CALL USING statements and in situations where you need to track the data being shared accross sub-programs.
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
